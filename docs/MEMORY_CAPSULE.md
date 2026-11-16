@@ -30,16 +30,16 @@
 
 ## The three facts most likely to be forgotten
 
-1. **Nine of the ten catalog products are invented.** `spotlight`, `smartmag`,
+1. **Nine of the catalog products are invented.** `spotlight`, `smartmag`,
    `techpulse`, `foodiebite`, `minimalgrid`, `chrononews`, `novastore`,
    `lumenlife`, `traveltrove` exist nowhere in the workspace. They are
    `status: 'placeholder'` and are excluded from the sitemap. Do not let one ship.
-2. **The first real product is published.** `BLG-GEL-001` (slug `llianmeva`) went
+2. **Four real products are published.** `BLG-GEL-001` (slug `llianmeva`) went
    live in C023 at $12.95 with `buyUrl: /contact` and the real v1.2.0 XML as its
    free edition. Its owner cleared resale; the entry is `resale: allowed` in
    `docs/REGISTRY.md`. The gate still refuses any other product that is not
    `allowed`. No PageSpeed score, reviews or sales exist, so the UI hides those
-   figures rather than printing zeroes. The second, `BLG-CHI-001` (slug `hannels-id-meva`), followed in C028 at the same price and buy path, with the v1.0.0 XML as a direct store download. The third, `BLG-BLBL-001` (slug `rld-newsmeva`), followed in C031 at the same price and buy path, with the v2.0.0 XML as a direct store download and no serial system (its detail page hides the activation blocks).
+   figures rather than printing zeroes. The second, `BLG-CHI-001` (slug `hannels-id-meva`), followed in C028 at the same price and buy path, with the v1.0.0 XML as a direct store download. The third, `BLG-BLBL-001` (slug `rld-newsmeva`), followed in C031 at the same price and buy path, with the v2.0.0 XML as a direct store download and no serial system (its detail page hides the activation blocks). The fourth, `BLG-IGX-001` (slug `novmeva`), followed in C034 on the same terms with the v1.0.0 XML as a direct store download and the free-edition credit/activation model.
 3. **Licensing is singular and server-side.** The client-side `MEVA-` validator
    was deleted in C002 -- it was inverted, accepting invented keys and rejecting
    real serials. `blogger-license-system` owns the model: a serial is five groups
@@ -565,3 +565,6 @@ The operator sent a snapshot framing for the RLD card: header straight into the 
 ## 2026-11-06 - WEBSTR001-C033 - novmeva's draft row reaches the repository
 
 The 2026-11-04 bootstrap of `BLG-IGX-001` left three files uncommitted for two days, and its stored repository link was the scaffold folder name (`novmeva-blg-igx-001`), which the operator had since renamed. Measured through the GitHub API before fixing: the real repository resolves, the stored one is Not Found and is absent from the account entirely -- and the other four product rows all resolve, so the defect was one row, not the registry. Same cause as C028's Hannels correction: `new-project.ps1` builds `--repo` from the folder it creates, and a later rename silently leaves the storefront pointing at nothing. `REGISTRY.md` was re-synced from `products.json`; the catalog row stays `status: draft` with its `TODO(operator)` fields, because price, checkout, trial artifact, demo URL and resale are the owner's decisions and `check-registry` refuses to publish over them. Lesson: an auto-registration is not finished when the files change -- it is finished when the committed files point at things that exist.
+## 2026-11-16 - WEBSTR001-C034 - BLG-IGX-001 published as the fourth product
+
+`novmeva` is live in the catalog at $12.95 (was $29.00) with `/contact` checkout, resale cleared by the owner in the publish order. The row carries measured project facts -- a responsive 12-column grid, featured row, label tabs, post TOC/reading time/share rail/breadcrumbs/related rail, system-aware dark mode, Reading Mode with narration, a two-post SafeLink flow, a URL shortener and WebPage/Article/BreadcrumbList JSON-LD -- and deliberately empty measurements (no PageSpeed, rating, review count or sales). The free edition is the real 878,151-byte v1.0.0 product XML served from this store; it keeps a TemplateMeva footer credit and an activation notice until a serial is pasted. The card shows a real headless-Chrome 1000x1328 homepage capture of the live demo instead of the generated mockup. Sitemap regenerated (4 product URLs), REGISTRY.md synced.

@@ -1262,45 +1262,128 @@ The free edition is the complete v2.0.0 template as one XML file: it carries no 
     reviews: [],
   },
   {
-    // AUTO-REGISTERED from BLG-IGX-001. Do not fill these in by guessing --
-    // TODO(operator): price, originalPrice, buyUrl, trialDownloadUrl, liveDemoUrl.
+    // Real product BLG-IGX-001, published in WEBSTR001-C034. Free-edition
+    // downloads are the v1.0.0 product XML served from this store
+    // (/download/novmeva-v1.0.0.xml); trialNote records what the free edition
+    // carries. Purchase is arranged through /contact while the store is
+    // pre-launch, so buyUrl is /contact. The card shows a real homepage capture
+    // of the live demo rather than a generated mockup.
     id: 'blg-igx-001-template',
-    slug: 'blg-igx-001-template',
-    status: 'draft',
+    slug: 'novmeva',
+    status: 'published',
     projectId: 'BLG-IGX-001',
-    title: 'novmeva',
-    tagline: 'TODO(operator): one line for the catalog card',
-    description: 'TODO(operator): one-line summary used in listings',
-    fullOverview: 'TODO(operator): long overview for the detail page.',
-    price: 0,
-    originalPrice: 0,
-    hasTrial: false,
-    trialDuration: '7 Days Free Trial',
-    trialDownloadUrl: '',
-    buyUrl: '',
+    title: 'NovMeva Blogger Template',
+    tagline: 'An original two-column magazine theme with a 12-column grid, Reading Mode narration, dark mode and a built-in shortener.',
+    description: 'NovMeva is a production-tested Blogger magazine theme: a responsive 12-column grid, featured row, label tabs, post table of contents, reading time, share rail, breadcrumbs and related posts, system-aware dark mode, a Reading Mode with narration, a two-post SafeLink flow and a URL shortener. The free edition is the complete v1.0.0 template in one XML upload.',
+    fullOverview: `NovMeva is an original magazine theme built for Blogger, not a port or rename of another template. Its homepage pairs a featured carousel and a 12-column story grid with label filter tabs, a latest-stories rail and a popular-posts block; the sidebar carries the house ad slots and the label-driven widgets. The layout is responsive from 320px to 1440px and the theme ships no required third-party script.
+
+    Post pages carry a table of contents, reading time, a share rail, visible breadcrumbs matched by BreadcrumbList JSON-LD, a related rail and a bottom pager. The theme emits WebPage, Article and BreadcrumbList JSON-LD, Open Graph and Twitter cards, and a canonical link. A system-aware light/dark toggle remembers the reader's choice without a flash of the wrong theme. Reading Mode opens a distraction-free reader that can narrate the article; it never starts narration by itself.
+
+    Outbound links can route through a two-post SafeLink reading flow with timers and scroll unlocks, and the theme includes a URL shortener for post, page and media links. The free edition is the full template with a TemplateMeva footer credit and a one-time activation notice while the install is unregistered. Pasting a licence serial in Blogger's Licence Activation gadget removes both and lets the footer carry your own copyright.`,
+    price: 12.95,
+    originalPrice: 29.00,
+    hasTrial: true,
+    trialDuration: 'Free Edition',
+    trialNote: 'The free edition is the complete v1.0.0 template. It keeps a TemplateMeva credit in the footer and may show a one-time activation notice while the install is unregistered. Pasting a licence serial removes the credit and the notice, and the footer then carries your own copyright. It does not expire.',
+    trialDownloadUrl: '/download/novmeva-v1.0.0.xml',
+    buyUrl: '/contact',
     rating: 0,
     reviewCount: 0,
     salesCount: 0,
     version: 'v1.0.0',
     releaseDate: '2026-11-04',
-    lastUpdated: '2026-11-04',
+    lastUpdated: '2026-11-16',
     category: 'Magazine',
-    tags: [],
+    tags: ['Magazine', 'Dark Mode', 'Reading Mode', 'Free Edition', 'SEO Rich', '2 Columns'],
     columns: '2 Columns',
     layout: 'Magazine',
     pageSpeedScore: { mobile: 0, desktop: 0 },
-    features: [],
-    specifications: [],
-    demos: [],
-    comparisonTable: [],
-    reviews: [],
-    thumbnail: '',
-    galleryImages: [],
-    liveDemoUrl: '',
+    thumbnail: '/images/novmeva-preview.jpg',
+    galleryImages: ['/images/novmeva-preview.jpg'],
+    liveDemoUrl: 'https://novmeva.blogspot.com/',
+    badge: 'NEW',
     rtlSupported: false,
-    darkModeSupported: false,
+    darkModeSupported: true,
     adsenseOptimized: false,
-    seoReady: false,
+    seoReady: true,
+    features: [
+      {
+        title: 'Responsive 12-Column Magazine Grid',
+        description: 'A featured carousel and story grid with label filter tabs, a latest-stories rail and a popular-posts block that reflow from 320px to 1440px.',
+        iconName: 'Layers',
+        isHighlight: true
+      },
+      {
+        title: 'Reading Mode with Narration',
+        description: 'A distraction-free reader that can narrate the article in a clear voice; it never starts narration by itself and the reader always stays in control.',
+        iconName: 'Sliders',
+        isHighlight: true
+      },
+      {
+        title: 'System-Aware Dark Mode',
+        description: 'A light/dark toggle that follows prefers-color-scheme, remembers the reader choice and renders without a flash of the wrong theme.',
+        iconName: 'Moon',
+        isHighlight: true
+      },
+      {
+        title: 'Post Pages That Keep Readers',
+        description: 'Table of contents, reading time, share rail, visible breadcrumbs, a related rail and a bottom pager on every article.',
+        iconName: 'Search',
+        isHighlight: true
+      },
+      {
+        title: 'Two-Post SafeLink Flow',
+        description: 'Outbound links can route through a reading interstitial with two 15-second timers and scroll unlocks. It is a reading flow, not a security guarantee.',
+        iconName: 'Key'
+      },
+      {
+        title: 'Built-In URL Shortener',
+        description: 'Post, page and media short links are handled by the theme Worker, with editable source settings from Layout.',
+        iconName: 'Zap'
+      },
+      {
+        title: 'SEO and Accessibility',
+        description: 'WebPage, Article and BreadcrumbList JSON-LD, OG and Twitter cards, canonical links, a skip link, focus rings and labelled controls.',
+        iconName: 'Share'
+      },
+      {
+        title: 'Free Edition + Serial Activation',
+        description: 'One upload installs the full template. A serial pasted into the Licence Activation gadget removes the footer credit and the activation notice.',
+        iconName: 'Key'
+      },
+    ],
+    specifications: [
+      { label: 'Template Platform', value: 'Google Blogger (Blogspot), single XML theme' },
+      { label: 'Version', value: 'v1.0.0' },
+      { label: 'Layout', value: '12-column responsive grid; two-column magazine home with sidebar' },
+      { label: 'Post Pages', value: 'TOC, reading time, share rail, BreadcrumbList, related rail, bottom pager' },
+      { label: 'Reading Mode', value: 'Distraction-free reader with narration; never auto-starts' },
+      { label: 'Dark Mode', value: 'Yes — system-aware, remembered, no flash' },
+      { label: 'RTL (Right to Left)', value: 'Not supported in v1.0.0' },
+      { label: 'SafeLink', value: 'Optional two-post reading flow with timers and scroll unlocks' },
+      { label: 'Shortener', value: 'Post, page and media short links via the theme Worker' },
+      { label: 'Ad Placements', value: 'Pre-styled slots; no AdSense code included' },
+      { label: 'SEO', value: 'WebPage, Article and BreadcrumbList JSON-LD; OG and Twitter cards; canonical' },
+      { label: 'Images', value: 'Blogger-resized variants with lazy loading' },
+      { label: 'Free Edition', value: 'Full template with footer credit + activation notice' },
+      { label: 'Activation', value: 'Blogger Layout -> Licence Activation gadget; one serial per blog' },
+      { label: 'Download', value: 'Free edition (v1.0.0) as a direct XML download' },
+      { label: 'Documentation', value: 'Project repo guides plus the demo blog' },
+      { label: 'Demo', value: 'https://novmeva.blogspot.com/' },
+    ],
+    demos: [],
+    comparisonTable: [
+      { feature: 'Full template and 12-column layout', trial: true, active: true },
+      { feature: 'Reading Mode and dark mode', trial: true, active: true },
+      { feature: 'TOC, breadcrumbs and JSON-LD', trial: true, active: true },
+      { feature: 'SafeLink flow and URL shortener', trial: true, active: true },
+      { feature: 'TemplateMeva footer credit', trial: 'Included', active: 'Removed', note: 'The free edition names TemplateMeva in the footer until a serial is activated.' },
+      { feature: 'Activation notice', trial: 'May appear', active: 'Removed' },
+      { feature: 'Your own footer copyright', trial: false, active: true },
+      { feature: 'Licence activation', trial: 'Not activated', active: 'Serial-activated' },
+      { feature: 'Price', trial: 'Free', active: '$12.95 one-time' },
+    ],
+    reviews: [],
   },
 ];
 
@@ -1311,10 +1394,11 @@ The free edition is the complete v2.0.0 template as one XML file: it carries no 
  * in `npm run dev` and hidden in a production build, because a production build is
  * the thing that gets deployed and a fixture in it is a lie with a URL on it.
  *
- * A production build therefore lists exactly three real products, `BLG-GEL-001`
+ * A production build therefore lists exactly four real products, `BLG-GEL-001`
  * (slug `llianmeva`, published in WEBSTR001-C023), `BLG-CHI-001`
- * (slug `hannels-id-meva`, published in WEBSTR001-C028) and `BLG-BLBL-001`
- * (slug `rld-newsmeva`, published in WEBSTR001-C031), and hides the nine
+ * (slug `hannels-id-meva`, published in WEBSTR001-C028), `BLG-BLBL-001`
+ * (slug `rld-newsmeva`, published in WEBSTR001-C031) and `BLG-IGX-001`
+ * (slug `novmeva`, published in WEBSTR001-C034), and hides the nine
  * invented fixtures. That is the true state of the catalog. See docs/TASKS.md ->
  * "Catalog honesty".
  */

@@ -92,21 +92,21 @@
     },
     {
       "projectId": "BLG-IGX-001",
-      "slug": "blg-igx-001-template",
-      "productName": "novmeva",
+      "slug": "novmeva",
+      "productName": "NovMeva Blogger Template",
       "repo": "https://github.com/kuldeep7ke/blogger-novmeva-template",
       "version": "v1.0.0",
-      "status": "draft",
-      "resale": "undecided",
+      "status": "published",
+      "resale": "allowed",
       "category": "Magazine",
-      "columns": null,
-      "darkModeSupported": null,
-      "rtlSupported": null,
-      "adsenseOptimized": null,
-      "liveUrl": null,
-      "trialArtifact": null,
+      "columns": "2 Columns",
+      "darkModeSupported": true,
+      "rtlSupported": false,
+      "adsenseOptimized": false,
+      "liveUrl": "https://novmeva.blogspot.com/",
+      "trialArtifact": "/download/novmeva-v1.0.0.xml",
       "registeredAt": "2026-11-04",
-      "notes": "Auto-registered by new-project.ps1 on 2026-11-04. Repo URL corrected 2026-11-06 (WEBSTR001-C033): the generator derives --repo from the folder it scaffolds (novmeva-blg-igx-001) and the operator renamed the repository to blogger-novmeva-template, so the generated URL 404s -- verified against the account's repository list. Needs: price, buyUrl, trial artifact, demo URL, and a resale decision."
+      "notes": "Published 2026-11-16 in WEBSTR001-C034 at $12.95 (was $29.00), with checkout arranged through /contact while the store is pre-launch; resale cleared by the owner in the publish order. The free edition is the complete v1.0.0 template: a 12-column magazine grid, featured row, label filter tabs, post TOC, reading time, share rail, BreadcrumbList, related rail, system-aware light/dark mode, a Reading Mode with narration, a two-post SafeLink reading flow and a URL shortener. It keeps a TemplateMeva footer credit and may show a one-time activation notice while the install is unregistered; pasting a licence serial removes both. The download is the 878,151-byte v1.0.0 product XML served from this store. Pre-styled ad positions exist but no AdSense publisher ID is bundled, so adsenseOptimized is false. No measured performance score exists, so no PageSpeed figure is published. RTL is not supported in v1.0.0. The card shows a real headless-Chrome homepage capture (1000x1328 JPEG) of the live demo."
     }
   ],
   "fixtures": [
