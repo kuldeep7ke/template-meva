@@ -568,3 +568,7 @@ The 2026-11-04 bootstrap of `BLG-IGX-001` left three files uncommitted for two d
 ## 2026-11-16 - WEBSTR001-C034 - BLG-IGX-001 published as the fourth product
 
 `novmeva` is live in the catalog at $12.95 (was $29.00) with `/contact` checkout, resale cleared by the owner in the publish order. The row carries measured project facts -- a responsive 12-column grid, featured row, label tabs, post TOC/reading time/share rail/breadcrumbs/related rail, system-aware dark mode, Reading Mode with narration, a two-post SafeLink flow, a URL shortener and WebPage/Article/BreadcrumbList JSON-LD -- and deliberately empty measurements (no PageSpeed, rating, review count or sales). The free edition is the real 878,151-byte v1.0.0 product XML served from this store; it keeps a TemplateMeva footer credit and an activation notice until a serial is pasted. The card shows a real headless-Chrome 1000x1328 homepage capture of the live demo instead of the generated mockup. Sitemap regenerated (4 product URLs), REGISTRY.md synced.
+
+### 2026-11-27 -- WEBSTR001-C035
+
+RLD NewsMeva demo link followed the blog move: the stale ldnewsmeva-test.blogspot.com host (404) is replaced by ldnewsmeva.blogspot.com in the catalog and registry. Lesson repeated from C030.

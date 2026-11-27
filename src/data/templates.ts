@@ -1027,7 +1027,7 @@ The free edition is the complete v2.0.0 template as one XML file: it carries no 
     pageSpeedScore: { mobile: 0, desktop: 0 },
     thumbnail: '/images/rld-newsmeva-preview.jpg',
     galleryImages: ['/images/rld-newsmeva-preview.jpg'],
-    liveDemoUrl: 'https://rldnewsmeva-test.blogspot.com/',
+    liveDemoUrl: 'https://rldnewsmeva.blogspot.com/',
     badge: 'NEW',
     rtlSupported: false,
     darkModeSupported: false,
@@ -1089,7 +1089,7 @@ The free edition is the complete v2.0.0 template as one XML file: it carries no 
       { label: 'Purchase', value: 'Contact page; no serial in v2.0.0' },
       { label: 'Download', value: 'Free edition (v2.0.0) as a direct XML download' },
       { label: 'Documentation', value: '21-post guide set on the demo blog plus repo guides' },
-      { label: 'Demo', value: 'https://rldnewsmeva-test.blogspot.com/' },
+      { label: 'Demo', value: 'https://rldnewsmeva.blogspot.com/' },
     ],
     demos: [],
     comparisonTable: [
