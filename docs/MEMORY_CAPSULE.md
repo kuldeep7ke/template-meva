@@ -572,3 +572,7 @@ The 2026-11-04 bootstrap of `BLG-IGX-001` left three files uncommitted for two d
 ### 2026-11-27 -- WEBSTR001-C035
 
 RLD NewsMeva demo link followed the blog move: the stale ldnewsmeva-test.blogspot.com host (404) is replaced by ldnewsmeva.blogspot.com in the catalog and registry. Lesson repeated from C030.
+
+### 2026-12-01 -- WEBSTR001-C036
+
+The catalog was reconciled with the five sibling template projects, each fact measured against the project rather than copied from the previous row. LlianMeva's v1.2.0 tree moved to BLG-C700 on 2026-11-30 under an unchanged version label, so lastUpdated now dates the tree. PermagMeva's two candidate demo blogs both answer 404, so its draft row carries no demo URL and its notes say so. All five product blogs were re-read live: llianmeva, hannelsidmeva, novmeva and rldnewsmeva still serve the free-edition serial their licence registry row names, and news24sahyadri.com serves the llianmeva serial because that site is a rebrand sub-project, not a product. Lesson: current state is a measurement, and a version label is not a date.
