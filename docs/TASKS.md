@@ -231,3 +231,36 @@ adopted-to, not the reverse.
 - [ ] Add prerendering for `/templates/:slug`. The store is a client-rendered
   SPA, so individual template pages currently index as an empty shell.
   - disposition: DEFERRED (largest single SEO win, but a real build decision)
+
+## 2026-12-01 workspace audit -- storefront status
+
+**DONE (measured today)**
+- [x] `npm test` PASS (typecheck, oxlint, registry, sitemap:check, id:check,
+      capsule:check) and `npm run build` PASS.
+- [x] Live deploy verified twice today: https://templatemeva.pages.dev serves
+      the exact bundle hash built here, and that bundle carries the current
+      catalog facts.
+- [x] Catalog reconciled with the projects it sells (WEBSTR001-C036): LlianMeva
+      lastUpdated now dates the tree the version label does not show; PermagMeva
+      carries no demo URL because both candidate blogs answer 404; the four
+      published products were re-read live and still serve the serials their
+      licence-registry rows name.
+- [x] Registry gate confirms no unpublished product is reachable: 4 published,
+      PermagMeva draft.
+
+**OWED**
+- [ ] PermagMeva's publication is blocked on the owner: no live blog, no resale
+      decision, no price. The catalog row is ready the moment those exist.
+- [ ] Eight ledger rows carry a stated reason instead of a commit seal (the id
+      gate reports this every run). They are honest, not broken -- but they are
+      the storefront's open bookkeeping.
+- [ ] Checkout is `/contact` by design while the licence Worker does not process
+      payments. Any real payment path is a product decision plus a Worker change.
+
+**PROOF BUILD PLAN**
+1. `npm test && npm run build` before touching catalog data.
+2. A product's facts are measured from its repository and its live blog, never
+   copied from the previous catalog row (that is how C030, C035 and C036 each
+   started with a stale URL).
+3. One change, one WEBSTR001-C id, one row in docs/CHANGES.md plus a capsule line.
+4. Deploy with wrangler pages, then confirm the live bundle hash matches dist.
