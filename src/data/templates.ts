@@ -1171,7 +1171,7 @@ The free edition is the complete v2.0.0 template as one XML file: it carries no 
     salesCount: 0,
     version: 'v1.2.0',
     releaseDate: '2026-10-06',
-    lastUpdated: '2026-10-22',
+    lastUpdated: '2026-11-30',
     category: 'Magazine',
     tags: ['Magazine', 'City Politics', 'Local News', 'Dark Mode', 'Reading Mode', 'Free Edition', 'SEO Rich', '2 Columns'],
     columns: '2 Columns',

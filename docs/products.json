@@ -34,7 +34,7 @@
       "liveUrl": "https://llianmeva.blogspot.com/",
       "trialArtifact": "https://llianmeva.blogspot.com/p/download.html",
       "registeredAt": "2026-10-06",
-      "notes": "Published 2026-10-23 in WEBSTR001-C023 at $12.95 (was $29.00), with checkout arranged through /contact while the store is pre-launch. The free edition is the complete v1.2.0 template with a TemplateMeva footer credit and a possible activation notice until a serial is pasted. Since WEBSTR001-C025 the download buttons route via the blog download page; public/download/llianmeva-v1.2.0.xml is retained as the release artifact. AdSense slots exist but no AdSense code is integrated, so adsenseOptimized is false. No measured performance score exists, so no PageSpeed figure is published. RTL is not supported in v1.2.0."
+      "notes": "Published 2026-10-23 in WEBSTR001-C023 at $12.95 (was $29.00), with checkout arranged through /contact while the store is pre-launch. The free edition is the complete v1.2.0 template with a TemplateMeva footer credit and a possible activation notice until a serial is pasted. Since WEBSTR001-C025 the download buttons route via the blog download page; public/download/llianmeva-v1.2.0.xml is retained as the release artifact. AdSense slots exist but no AdSense code is integrated, so adsenseOptimized is false. No measured performance score exists, so no PageSpeed figure is published. RTL is not supported in v1.2.0. WEBSTR001-C036 (2026-12-01): the template repository's v1.2.0 tree moved on to BLG-C700 on 2026-11-30 while the version label stayed v1.2.0, and this storefront's lastUpdated follows the tree it ships rather than the label. The live blog was re-read the same day and still serves the llm free-edition serial."
     },
     {
       "projectId": "BLG-CHI-001",
@@ -88,7 +88,7 @@
       "liveUrl": null,
       "trialArtifact": null,
       "registeredAt": "2026-10-19",
-      "notes": "Registered 2026-10-19 via tools/register-product.cjs (WEBSTR001-C021). Needs: price, buyUrl, trial artifact, demo URL, and a resale decision."
+      "notes": "Registered 2026-10-19 via tools/register-product.cjs (WEBSTR001-C021). Needs: price, buyUrl, trial artifact, demo URL, and a resale decision. WEBSTR001-C036 (2026-12-01): the two candidate blogs this row and blogger-permagmeva-template's docs name -- permagmeva-testing.blogspot.com and permagmeva.blogspot.com -- both answer 404, so the row stays draft with no demo URL rather than advertising a dead one. The repository itself is current: v1.0.0 product/test/author-edition XML, free-release.json, and its own guard gate all pass."
     },
     {
       "projectId": "BLG-IGX-001",
