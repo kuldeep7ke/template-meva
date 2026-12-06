@@ -585,3 +585,7 @@ PermagMeva (BLG-PBH-001) fully wired on the brand page. The auto-registered `blg
 ### 2026-12-06 -- WEBSTR001-C038
 
 PermagMeva (BLG-PBH-001) is now **published**: `status: published`, `resale: allowed`, price $12.95, `buyUrl: /contact`, real free-edition trial artifact (`/download/permagmeva-v1.0.0.xml`), `liveUrl` + demo `https://permagmeva.blogspot.com/`, `darkModeSupported`. Published via the owner's publish path ("same as other have on site") -- house price and contact-buy path reused, no new invented number. Sitemap regenerated (5 product URLs), registry synced. Companion blogger-license change BLG-C603. Live serial `per-free-12026-tdv8g-rezsp` + license guard `80cf5a2eb0f1` + creditRev 3 verified against the live blog; guard checks 264/0 and serial-lock 90/0 pass.
+
+### 2026-12-06 -- WEBSTR001-C039
+
+PermagMeva catalog preview uses the live capture (operator-supplied `permagmeva live.PNG` -> `/images/permagmeva-preview.png`) instead of the generated SVG mockup; published status from C038 is the buyer-facing surface.
