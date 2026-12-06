@@ -78,17 +78,17 @@
       "productName": "Blogger PermagMeva Template",
       "repo": "https://github.com/kuldeep7ke/blogger-permagmeva-template",
       "version": "v1.0.0",
-      "status": "draft",
-      "resale": "undecided",
+      "status": "published",
+      "resale": "allowed",
       "category": "Magazine",
       "columns": "2 Columns",
       "darkModeSupported": true,
       "rtlSupported": null,
       "adsenseOptimized": null,
       "liveUrl": "https://permagmeva.blogspot.com/",
-      "trialArtifact": null,
+      "trialArtifact": "/download/permagmeva-v1.0.0.xml",
       "registeredAt": "2026-10-19",
-      "notes": "Registered 2026-10-19 via tools/register-product.cjs (WEBSTR001-C021). Needs: price, buyUrl, trial artifact, and a resale decision to publish. WEBSTR001-C036 (2026-12-01) measured permagmeva-testing.blogspot.com and permagmeva.blogspot.com at 404. WEBSTR001-C037 (2026-12-06): re-measured -- permagmeva-testing.blogspot.com is 404, but https://permagmeva.blogspot.com/ answers 200, serves the current v1.0.0 release and its free-edition serial, and `npm run live-serial` answers MATCH; the row's liveUrl and the catalog demo URL name that blog. The repository itself is current: v1.0.0 product/test/author-edition XML, free-release.json, and its own guard gate all pass. Dark mode is supported."
+      "notes": "Published 2026-12-06 at $12.95 (house price, cleared for resale in the publish order, like the C031/C034 publishes). WEBSTR001-C036 (2026-12-01) measured permagmeva-testing.blogspot.com and permagmeva.blogspot.com at 404; WEBSTR001-C037 (2026-12-06) re-measured -- permagmeva-testing.blogspot.com is 404, https://permagmeva.blogspot.com/ answers 200 serving the v1.0.0 release + free-edition serial and `npm run live-serial` answers MATCH; liveUrl and the catalog demo URL name that blog. The repository itself is current: v1.0.0 product/test/author-edition XML, free-release.json, and its own guard gate all pass. Dark mode is supported. Trial artifact = the v1.0.0 product XML served from this store; buyUrl is /contact by decision while the licence Worker does not process payments."
     },
     {
       "projectId": "BLG-IGX-001",

@@ -1103,12 +1103,14 @@ The free edition is the complete v2.0.0 template as one XML file: it carries no 
   },
   {
     // Real product BLG-PBH-001 (PermagMeva), measured against the project and
-    // its live blog. Registered WEBSTR001-C021, reconciled WEBSTR001-C036.
-    // TODO(operator): price, originalPrice, buyUrl, trial artifact, and a
-    // resale decision -- publishing requires resale: 'allowed' + a real price.
+    // its live blog. Published in WEBSTR001-C038 at the house price $12.95 with
+    // resale cleared (publish order, same as C031/C034); free-edition trial
+    // artifact is served from public/download/permagmeva-v1.0.0.xml (byte-
+    // identical to the template repo product XML). Live demo:
+    // https://permagmeva.blogspot.com/.
     id: 'blg-pbh-001-template',
     slug: 'blg-pbh-001-template',
-    status: 'draft',
+    status: 'published',
     projectId: 'BLG-PBH-001',
     title: 'Blogger PermagMeva Template',
     tagline: 'A full-width magazine Blogger theme with mega menus, house-ad slots and a licence-guarded free edition.',
@@ -1118,13 +1120,13 @@ The free edition is the complete v2.0.0 template as one XML file: it carries no 
     Branding is gadget-driven: the blog title or a logo image becomes the header brand, with the title's second word automatically bubbled, and the footer brand is gadget-configured. The full-width menu bar adds a sliding hover bubble and full-bleed mega menus, house-ad slots ship at reference sizes, a Follow/Mailchimp subscribe combo is built in, dark mode is supported, and a complete demo kit of posts, pages, menus and social rows is included.
 
     The free edition is licence-guarded: the shared licence guard sends every install to the TemplateMeva licence Worker, a free-edition serial is minted and verified, and a Licence Activation gadget accepts a serial. A live blog at permagmeva.blogspot.com serves the current release and its free serial; it is re-checked with the template's own live-serial tool. The template's own full gate chain, licence-guard checks and free-serial locks pass.`,
-    price: 0,
-    originalPrice: 0,
+    price: 12.95,
+    originalPrice: 29.00,
     hasTrial: true,
     trialDuration: 'Free Edition',
     trialNote: 'The free edition is the complete v1.0.0 template with a TemplateMeva footer credit and a one-time activation notice while the install is unregistered. Pasting a licence serial removes the credit and the notice. The free-edition serial is minted by the template and verified against the licence Worker; it does not expire.',
-    trialDownloadUrl: '',
-    buyUrl: '',
+    trialDownloadUrl: '/download/permagmeva-v1.0.0.xml',
+    buyUrl: '/contact',
     rating: 0,
     reviewCount: 0,
     salesCount: 0,
