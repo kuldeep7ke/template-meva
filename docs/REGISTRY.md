@@ -13,6 +13,43 @@
 | `BLG-BLBL-001` | RLD NewsMeva Blogger Template | v2.0.0 | **published** | allowed | [repo](https://github.com/kuldeep7ke/blogger-rld-newsmeva-template) |
 | `BLG-PBH-001` | Blogger PermagMeva Template | v1.0.0 | **published** | allowed | [repo](https://github.com/kuldeep7ke/blogger-permagmeva-template) |
 | `BLG-IGX-001` | NovMeva Blogger Template | v1.0.0 | **published** | allowed | [repo](https://github.com/kuldeep7ke/blogger-novmeva-template) |
+| `BLG-PURE-001` | ureapkmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-ureapkmeva-template) |
+| `BLG-BETA-001` | etastomeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-etastomeva-template) |
+| `BLG-MEGA-001` | egashopmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-egashopmeva-template) |
+| `BLG-SORA-001` | oracartmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-oracartmeva-template) |
+| `BLG-JETT-001` | etthememeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-etthememeva-template) |
+| `BLG-WIRE-001` | irednemeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-irednemeva-template) |
+| `BLG-DEVF-001` | evfoliomeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-evfoliomeva-template) |
+| `BLG-MAGC-001` | agiccvmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-agiccvmeva-template) |
+| `BLG-STOR-001` | tormpormeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-tormpormeva-template) |
+| `BLG-TYRI-001` | yrinmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-yrinmeva-template) |
+| `BLG-VCAR-001` | cardmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-cardmeva-template) |
+| `BLG-LITE-001` | itespotmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-itespotmeva-template) |
+| `BLG-MOVJ-001` | oviejalmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-oviejalmeva-template) |
+| `BLG-MOVW-001` | oviewmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-oviewmeva-template) |
+| `BLG-AULI-001` | ulianmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-ulianmeva-template) |
+| `BLG-LANT-001` | antromeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-antromeva-template) |
+| `BLG-MAGS-001` | agspotmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-agspotmeva-template) |
+| `BLG-ROYA-001` | oyalmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-oyalmeva-template) |
+| `BLG-SPOT-001` | potbuzzmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-potbuzzmeva-template) |
+| `BLG-STAR-001` | tartermeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-tartermeva-template) |
+| `BLG-ALEX-001` | lexmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-lexmeva-template) |
+| `BLG-GALA-001` | alaxymmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-alaxymmeva-template) |
+| `BLG-HELI-001` | eliomeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-eliomeva-template) |
+| `BLG-MAGP-001` | agpromeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-agpromeva-template) |
+| `BLG-MEDA-001` | edianameva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-edianameva-template) |
+| `BLG-NWPT-001` | ewspapermeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-ewspapermeva-template) |
+| `BLG-NWEB-001` | eblogtemeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-eblogtemeva-template) |
+| `BLG-OFFI-001` | ficialmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-ficialmeva-template) |
+| `BLG-PALK-001` | alkimeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-alkimeva-template) |
+| `BLG-PROF-001` | rofilevmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-rofilevmeva-template) |
+| `BLG-SEOI-001` | eoifymeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-eoifymeva-template) |
+| `BLG-CORE-001` | oremeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-oremeva-template) |
+| `BLG-TMUI-001` | echmuimeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-echmuimeva-template) |
+| `BLG-TECH-001` | echtunmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-echtunmeva-template) |
+| `BLG-REGP-001` | egplaymeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-egplaymeva-template) |
+| `BLG-JAAN-001` | aanihdmeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-aanihdmeva-template) |
+| `BLG-THEM-001` | hemoviemeva | v1.0.0 | **draft** | undecided | [repo](https://github.com/kuldeep7ke/blogger-hemoviemeva-template) |
 
 `published` is the only status that appears in the storefront catalog and in
 `public/sitemap.xml`. The gate refuses to publish an entry whose `resale` is
