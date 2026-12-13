@@ -589,3 +589,7 @@ PermagMeva (BLG-PBH-001) is now **published**: `status: published`, `resale: all
 ### 2026-12-06 -- WEBSTR001-C039
 
 PermagMeva catalog preview uses the live capture (operator-supplied `permagmeva live.PNG` -> `/images/permagmeva-preview.png`) instead of the generated SVG mockup; published status from C038 is the buyer-facing surface.
+
+### 2026-12-13 -- WEBSTR001-C040
+
+37 draft registrations landed from the 2026-12-13 adoption wave (the-machine B-099): one per new template project bootstrapped from the "New Blogger Template to add" download, repo URLs corrected from the generator scaffold names to the final `blogger-<rebrand>-template` repositories (the C033 derivation defect, repeated by construction and corrected the same way). Registry re-synced: 42 registered products (5 published + 37 drafts). All 37 stay **draft** with `TODO(operator)` markers -- no price, demo URL or resale decision was invented. Private-repo creation continues in a slow randomized phase (19 created and measured PRIVATE at seal time); see `the-machine/docs/SESSION-REPORT-2026-12-13.md`.
